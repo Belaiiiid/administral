@@ -40,3 +40,5 @@ backend/app/modules/chatbot/rag/data/questions_sans_reponse.jsonl
 # Local Claude config
 .claude/
 .impeccable/ 
+# Local Claude Code settings
+.claude/
